@@ -7,13 +7,13 @@ import json
 from pathlib import Path
 
 
-def shortest_path(graph, source, target):
-    """Return (path, distance, trace) for integer nonnegative edge weights.
+def dijkstra_search(graph, source, target=None, *, record_trace=False):
+    """Return distances and predecessors, optionally stopping at a settled target.
 
-    The adjacency mapping includes every node, including isolated nodes.
-    If no route exists, the path is empty and the distance is None.
+    Pass no target for distances to all reachable nodes. If a target is given,
+    other nodes' distances may still be tentative.
     """
-    if source not in graph or target not in graph:
+    if source not in graph or (target is not None and target not in graph):
         raise ValueError("Both query endpoints must be in the graph.")
     for neighbors in graph.values():
         for neighbor, weight in neighbors.items():
@@ -31,12 +31,10 @@ def shortest_path(graph, source, target):
         cost, node = heapq.heappop(queue)
         if cost != distances[node]:
             continue
-        trace.append({"event": "settle", "node": node, "distance": cost})
+        if record_trace:
+            trace.append({"event": "settle", "node": node, "distance": cost})
         if node == target:
-            path = [node]
-            while path[-1] != source:
-                path.append(previous[path[-1]])
-            return list(reversed(path)), cost, trace
+            break
 
         for neighbor, weight in sorted(graph[node].items()):
             old_cost = distances.get(neighbor)
@@ -45,18 +43,34 @@ def shortest_path(graph, source, target):
                 distances[neighbor] = candidate
                 previous[neighbor] = node
                 heapq.heappush(queue, (candidate, neighbor))
-                trace.append(
-                    {
-                        "event": "relax",
-                        "from": node,
-                        "to": neighbor,
-                        "edge_weight": weight,
-                        "old_distance": old_cost,
-                        "new_distance": candidate,
-                    }
-                )
+                if record_trace:
+                    trace.append(
+                        {
+                            "event": "relax",
+                            "from": node,
+                            "to": neighbor,
+                            "edge_weight": weight,
+                            "old_distance": old_cost,
+                            "new_distance": candidate,
+                        }
+                    )
 
-    return [], None, trace
+    return distances, previous, trace
+
+
+def recover_path(source, target, distances, previous):
+    if target not in distances:
+        return []
+    path = [target]
+    while path[-1] != source:
+        path.append(previous[path[-1]])
+    return list(reversed(path))
+
+
+def shortest_path(graph, source, target):
+    """Return (path, distance, trace) or ([], None, trace) if unreachable."""
+    distances, previous, trace = dijkstra_search(graph, source, target, record_trace=True)
+    return recover_path(source, target, distances, previous), distances.get(target), trace
 
 
 def four_intersection_graph(bd_weight):
