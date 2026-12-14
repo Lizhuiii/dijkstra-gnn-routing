@@ -1,0 +1,3 @@
+map_id,source,target,method,path,optimal_cost,status
+four_nodes_base,A,D,dijkstra,A -> B -> D,4,optimal
+four_nodes_congestion,A,D,dijkstra,A -> C -> D,6,optimal

@@ -1,0 +1,168 @@
+[
+  {
+    "map_id": "four_nodes_base",
+    "roads": [
+      {
+        "u": "A",
+        "v": "B",
+        "weight": 2
+      },
+      {
+        "u": "A",
+        "v": "C",
+        "weight": 3
+      },
+      {
+        "u": "B",
+        "v": "D",
+        "weight": 2
+      },
+      {
+        "u": "C",
+        "v": "D",
+        "weight": 3
+      }
+    ],
+    "source": "A",
+    "target": "D",
+    "path": [
+      "A",
+      "B",
+      "D"
+    ],
+    "optimal_cost": 4,
+    "events": [
+      {
+        "event": "settle",
+        "node": "A",
+        "distance": 0
+      },
+      {
+        "event": "relax",
+        "from": "A",
+        "to": "B",
+        "edge_weight": 2,
+        "old_distance": null,
+        "new_distance": 2
+      },
+      {
+        "event": "relax",
+        "from": "A",
+        "to": "C",
+        "edge_weight": 3,
+        "old_distance": null,
+        "new_distance": 3
+      },
+      {
+        "event": "settle",
+        "node": "B",
+        "distance": 2
+      },
+      {
+        "event": "relax",
+        "from": "B",
+        "to": "D",
+        "edge_weight": 2,
+        "old_distance": null,
+        "new_distance": 4
+      },
+      {
+        "event": "settle",
+        "node": "C",
+        "distance": 3
+      },
+      {
+        "event": "settle",
+        "node": "D",
+        "distance": 4
+      }
+    ]
+  },
+  {
+    "map_id": "four_nodes_congestion",
+    "roads": [
+      {
+        "u": "A",
+        "v": "B",
+        "weight": 2
+      },
+      {
+        "u": "A",
+        "v": "C",
+        "weight": 3
+      },
+      {
+        "u": "B",
+        "v": "D",
+        "weight": 7
+      },
+      {
+        "u": "C",
+        "v": "D",
+        "weight": 3
+      }
+    ],
+    "source": "A",
+    "target": "D",
+    "path": [
+      "A",
+      "C",
+      "D"
+    ],
+    "optimal_cost": 6,
+    "events": [
+      {
+        "event": "settle",
+        "node": "A",
+        "distance": 0
+      },
+      {
+        "event": "relax",
+        "from": "A",
+        "to": "B",
+        "edge_weight": 2,
+        "old_distance": null,
+        "new_distance": 2
+      },
+      {
+        "event": "relax",
+        "from": "A",
+        "to": "C",
+        "edge_weight": 3,
+        "old_distance": null,
+        "new_distance": 3
+      },
+      {
+        "event": "settle",
+        "node": "B",
+        "distance": 2
+      },
+      {
+        "event": "relax",
+        "from": "B",
+        "to": "D",
+        "edge_weight": 7,
+        "old_distance": null,
+        "new_distance": 9
+      },
+      {
+        "event": "settle",
+        "node": "C",
+        "distance": 3
+      },
+      {
+        "event": "relax",
+        "from": "C",
+        "to": "D",
+        "edge_weight": 3,
+        "old_distance": 9,
+        "new_distance": 6
+      },
+      {
+        "event": "settle",
+        "node": "D",
+        "distance": 6
+      }
+    ]
+  }
+]
