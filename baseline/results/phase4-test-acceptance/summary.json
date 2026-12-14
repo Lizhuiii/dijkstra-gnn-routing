@@ -1,0 +1,40 @@
+{
+  "stage": "阶段 4 保留测试图流程验收",
+  "device": "cpu",
+  "torch": "2.6.0+cu124",
+  "python": "3.11.18",
+  "weights_dir": "runs/rtx3090-validation",
+  "source_summary": "runs/rtx3090-validation/summary.json",
+  "test_maps": [
+    "grid-6-20261815",
+    "grid-7-20261914",
+    "grid-8-20262015",
+    "grid-8-20262021"
+  ],
+  "test_query_count": 24,
+  "edge_aware_selected_epoch": 45,
+  "edge_blind_selected_epoch": 10,
+  "methods": {
+    "dijkstra": {
+      "route_queries": 24,
+      "optimal_routes": 24,
+      "arrived_routes": 24,
+      "failures": {}
+    },
+    "edge_aware_gnn": {
+      "route_queries": 24,
+      "optimal_routes": 17,
+      "arrived_routes": 20,
+      "failures": {
+        "cycle": 4
+      }
+    },
+    "edge_blind_gnn": {
+      "route_queries": 24,
+      "optimal_routes": 8,
+      "arrived_routes": 24,
+      "failures": {}
+    }
+  },
+  "csv_records": 72
+}
