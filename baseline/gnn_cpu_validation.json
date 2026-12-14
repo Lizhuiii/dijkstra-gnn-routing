@@ -1,0 +1,471 @@
+{
+  "mode": "validation",
+  "device": "cpu",
+  "torch": "2.6.0+cpu",
+  "python": "3.12.16",
+  "gpu": null,
+  "seed": 20261214,
+  "epochs": 60,
+  "hidden": 32,
+  "rounds": 10,
+  "batch_size": 8,
+  "eval_every": 5,
+  "learning_rate": 0.003,
+  "training_maps": [
+    "grid-6-20261814",
+    "grid-6-20261816",
+    "grid-6-20261817",
+    "grid-6-20261819",
+    "grid-6-20261820",
+    "grid-6-20261821",
+    "grid-7-20261915",
+    "grid-7-20261916",
+    "grid-7-20261917",
+    "grid-7-20261918",
+    "grid-7-20261920",
+    "grid-8-20262016",
+    "grid-8-20262017",
+    "grid-8-20262018",
+    "grid-8-20262019",
+    "grid-8-20262020"
+  ],
+  "evaluation_maps": [
+    "grid-6-20261818",
+    "grid-7-20261919",
+    "grid-7-20261921",
+    "grid-8-20262014"
+  ],
+  "checkpoint_rule": "most optimal routes, then arrivals, then next-hop hits; earliest tie",
+  "variants": [
+    {
+      "variant": "edge_aware",
+      "selected_epoch": 55,
+      "seconds_with_evaluation": 5.881299261000095,
+      "route_queries": 24,
+      "optimal_routes": 18,
+      "arrived_routes": 23,
+      "optimal_rate": 0.75,
+      "arrival_rate": 0.9583333333333334,
+      "mean_extra_cost_among_arrivals": 0.2608695652173913,
+      "labeled_nodes": 582,
+      "next_hop_hits": 545,
+      "next_hop_accuracy": 0.936426116838488,
+      "failures": {
+        "cycle": 1
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 1.2930853962898254,
+          "route_queries": 24,
+          "optimal_routes": 0,
+          "arrived_routes": 0,
+          "optimal_rate": 0.0,
+          "arrival_rate": 0.0,
+          "mean_extra_cost_among_arrivals": null,
+          "labeled_nodes": 582,
+          "next_hop_hits": 279,
+          "next_hop_accuracy": 0.4793814432989691,
+          "failures": {
+            "cycle": 24
+          }
+        },
+        {
+          "epoch": 5,
+          "loss": 1.0011516312758129,
+          "route_queries": 24,
+          "optimal_routes": 4,
+          "arrived_routes": 5,
+          "optimal_rate": 0.16666666666666666,
+          "arrival_rate": 0.20833333333333334,
+          "mean_extra_cost_among_arrivals": 0.2,
+          "labeled_nodes": 582,
+          "next_hop_hits": 346,
+          "next_hop_accuracy": 0.5945017182130584,
+          "failures": {
+            "cycle": 19
+          }
+        },
+        {
+          "epoch": 10,
+          "loss": 0.5355962514877319,
+          "route_queries": 24,
+          "optimal_routes": 8,
+          "arrived_routes": 23,
+          "optimal_rate": 0.3333333333333333,
+          "arrival_rate": 0.9583333333333334,
+          "mean_extra_cost_among_arrivals": 1.4782608695652173,
+          "labeled_nodes": 582,
+          "next_hop_hits": 450,
+          "next_hop_accuracy": 0.7731958762886598,
+          "failures": {
+            "cycle": 1
+          }
+        },
+        {
+          "epoch": 15,
+          "loss": 0.4426526129245758,
+          "route_queries": 24,
+          "optimal_routes": 8,
+          "arrived_routes": 22,
+          "optimal_rate": 0.3333333333333333,
+          "arrival_rate": 0.9166666666666666,
+          "mean_extra_cost_among_arrivals": 1.4090909090909092,
+          "labeled_nodes": 582,
+          "next_hop_hits": 461,
+          "next_hop_accuracy": 0.7920962199312714,
+          "failures": {
+            "cycle": 2
+          }
+        },
+        {
+          "epoch": 20,
+          "loss": 0.37858207027117413,
+          "route_queries": 24,
+          "optimal_routes": 11,
+          "arrived_routes": 20,
+          "optimal_rate": 0.4583333333333333,
+          "arrival_rate": 0.8333333333333334,
+          "mean_extra_cost_among_arrivals": 0.85,
+          "labeled_nodes": 582,
+          "next_hop_hits": 486,
+          "next_hop_accuracy": 0.8350515463917526,
+          "failures": {
+            "cycle": 4
+          }
+        },
+        {
+          "epoch": 25,
+          "loss": 0.3186308890581131,
+          "route_queries": 24,
+          "optimal_routes": 8,
+          "arrived_routes": 20,
+          "optimal_rate": 0.3333333333333333,
+          "arrival_rate": 0.8333333333333334,
+          "mean_extra_cost_among_arrivals": 1.05,
+          "labeled_nodes": 582,
+          "next_hop_hits": 498,
+          "next_hop_accuracy": 0.8556701030927835,
+          "failures": {
+            "cycle": 4
+          }
+        },
+        {
+          "epoch": 30,
+          "loss": 0.2734564244747162,
+          "route_queries": 24,
+          "optimal_routes": 12,
+          "arrived_routes": 23,
+          "optimal_rate": 0.5,
+          "arrival_rate": 0.9583333333333334,
+          "mean_extra_cost_among_arrivals": 0.6086956521739131,
+          "labeled_nodes": 582,
+          "next_hop_hits": 507,
+          "next_hop_accuracy": 0.8711340206185567,
+          "failures": {
+            "cycle": 1
+          }
+        },
+        {
+          "epoch": 35,
+          "loss": 0.2080754116177559,
+          "route_queries": 24,
+          "optimal_routes": 14,
+          "arrived_routes": 22,
+          "optimal_rate": 0.5833333333333334,
+          "arrival_rate": 0.9166666666666666,
+          "mean_extra_cost_among_arrivals": 0.5909090909090909,
+          "labeled_nodes": 582,
+          "next_hop_hits": 524,
+          "next_hop_accuracy": 0.9003436426116839,
+          "failures": {
+            "cycle": 2
+          }
+        },
+        {
+          "epoch": 40,
+          "loss": 0.1958089197675387,
+          "route_queries": 24,
+          "optimal_routes": 14,
+          "arrived_routes": 21,
+          "optimal_rate": 0.5833333333333334,
+          "arrival_rate": 0.875,
+          "mean_extra_cost_among_arrivals": 0.6190476190476191,
+          "labeled_nodes": 582,
+          "next_hop_hits": 524,
+          "next_hop_accuracy": 0.9003436426116839,
+          "failures": {
+            "cycle": 3
+          }
+        },
+        {
+          "epoch": 45,
+          "loss": 0.1691076954205831,
+          "route_queries": 24,
+          "optimal_routes": 15,
+          "arrived_routes": 20,
+          "optimal_rate": 0.625,
+          "arrival_rate": 0.8333333333333334,
+          "mean_extra_cost_among_arrivals": 0.3,
+          "labeled_nodes": 582,
+          "next_hop_hits": 540,
+          "next_hop_accuracy": 0.9278350515463918,
+          "failures": {
+            "cycle": 4
+          }
+        },
+        {
+          "epoch": 50,
+          "loss": 0.15713604787985483,
+          "route_queries": 24,
+          "optimal_routes": 18,
+          "arrived_routes": 21,
+          "optimal_rate": 0.75,
+          "arrival_rate": 0.875,
+          "mean_extra_cost_among_arrivals": 0.42857142857142855,
+          "labeled_nodes": 582,
+          "next_hop_hits": 534,
+          "next_hop_accuracy": 0.9175257731958762,
+          "failures": {
+            "cycle": 3
+          }
+        },
+        {
+          "epoch": 55,
+          "loss": 0.13713840767741203,
+          "route_queries": 24,
+          "optimal_routes": 18,
+          "arrived_routes": 23,
+          "optimal_rate": 0.75,
+          "arrival_rate": 0.9583333333333334,
+          "mean_extra_cost_among_arrivals": 0.2608695652173913,
+          "labeled_nodes": 582,
+          "next_hop_hits": 545,
+          "next_hop_accuracy": 0.936426116838488,
+          "failures": {
+            "cycle": 1
+          }
+        },
+        {
+          "epoch": 60,
+          "loss": 0.1432637833058834,
+          "route_queries": 24,
+          "optimal_routes": 15,
+          "arrived_routes": 23,
+          "optimal_rate": 0.625,
+          "arrival_rate": 0.9583333333333334,
+          "mean_extra_cost_among_arrivals": 0.391304347826087,
+          "labeled_nodes": 582,
+          "next_hop_hits": 536,
+          "next_hop_accuracy": 0.9209621993127147,
+          "failures": {
+            "cycle": 1
+          }
+        }
+      ]
+    },
+    {
+      "variant": "edge_blind",
+      "selected_epoch": 25,
+      "seconds_with_evaluation": 5.596272134999708,
+      "route_queries": 24,
+      "optimal_routes": 5,
+      "arrived_routes": 24,
+      "optimal_rate": 0.20833333333333334,
+      "arrival_rate": 1.0,
+      "mean_extra_cost_among_arrivals": 5.875,
+      "labeled_nodes": 582,
+      "next_hop_hits": 343,
+      "next_hop_accuracy": 0.5893470790378007,
+      "failures": {},
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 1.2997495929400127,
+          "route_queries": 24,
+          "optimal_routes": 0,
+          "arrived_routes": 0,
+          "optimal_rate": 0.0,
+          "arrival_rate": 0.0,
+          "mean_extra_cost_among_arrivals": null,
+          "labeled_nodes": 582,
+          "next_hop_hits": 234,
+          "next_hop_accuracy": 0.4020618556701031,
+          "failures": {
+            "cycle": 24
+          }
+        },
+        {
+          "epoch": 5,
+          "loss": 1.0792201658089955,
+          "route_queries": 24,
+          "optimal_routes": 4,
+          "arrived_routes": 23,
+          "optimal_rate": 0.16666666666666666,
+          "arrival_rate": 0.9583333333333334,
+          "mean_extra_cost_among_arrivals": 5.565217391304348,
+          "labeled_nodes": 582,
+          "next_hop_hits": 326,
+          "next_hop_accuracy": 0.5601374570446735,
+          "failures": {
+            "cycle": 1
+          }
+        },
+        {
+          "epoch": 10,
+          "loss": 0.8121058742205302,
+          "route_queries": 24,
+          "optimal_routes": 4,
+          "arrived_routes": 24,
+          "optimal_rate": 0.16666666666666666,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 5.791666666666667,
+          "labeled_nodes": 582,
+          "next_hop_hits": 340,
+          "next_hop_accuracy": 0.584192439862543,
+          "failures": {}
+        },
+        {
+          "epoch": 15,
+          "loss": 0.8070529599984487,
+          "route_queries": 24,
+          "optimal_routes": 5,
+          "arrived_routes": 24,
+          "optimal_rate": 0.20833333333333334,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 6.166666666666667,
+          "labeled_nodes": 582,
+          "next_hop_hits": 342,
+          "next_hop_accuracy": 0.5876288659793815,
+          "failures": {}
+        },
+        {
+          "epoch": 20,
+          "loss": 0.8064662317434946,
+          "route_queries": 24,
+          "optimal_routes": 5,
+          "arrived_routes": 24,
+          "optimal_rate": 0.20833333333333334,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 6.125,
+          "labeled_nodes": 582,
+          "next_hop_hits": 338,
+          "next_hop_accuracy": 0.5807560137457045,
+          "failures": {}
+        },
+        {
+          "epoch": 25,
+          "loss": 0.8049422899881998,
+          "route_queries": 24,
+          "optimal_routes": 5,
+          "arrived_routes": 24,
+          "optimal_rate": 0.20833333333333334,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 5.875,
+          "labeled_nodes": 582,
+          "next_hop_hits": 343,
+          "next_hop_accuracy": 0.5893470790378007,
+          "failures": {}
+        },
+        {
+          "epoch": 30,
+          "loss": 0.8035745620727539,
+          "route_queries": 24,
+          "optimal_routes": 4,
+          "arrived_routes": 24,
+          "optimal_rate": 0.16666666666666666,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 6.333333333333333,
+          "labeled_nodes": 582,
+          "next_hop_hits": 339,
+          "next_hop_accuracy": 0.5824742268041238,
+          "failures": {}
+        },
+        {
+          "epoch": 35,
+          "loss": 0.8033449153105418,
+          "route_queries": 24,
+          "optimal_routes": 4,
+          "arrived_routes": 24,
+          "optimal_rate": 0.16666666666666666,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 5.625,
+          "labeled_nodes": 582,
+          "next_hop_hits": 341,
+          "next_hop_accuracy": 0.5859106529209622,
+          "failures": {}
+        },
+        {
+          "epoch": 40,
+          "loss": 0.8029376268386841,
+          "route_queries": 24,
+          "optimal_routes": 4,
+          "arrived_routes": 24,
+          "optimal_rate": 0.16666666666666666,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 6.25,
+          "labeled_nodes": 582,
+          "next_hop_hits": 341,
+          "next_hop_accuracy": 0.5859106529209622,
+          "failures": {}
+        },
+        {
+          "epoch": 45,
+          "loss": 0.7959933777650198,
+          "route_queries": 24,
+          "optimal_routes": 4,
+          "arrived_routes": 24,
+          "optimal_rate": 0.16666666666666666,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 6.083333333333333,
+          "labeled_nodes": 582,
+          "next_hop_hits": 338,
+          "next_hop_accuracy": 0.5807560137457045,
+          "failures": {}
+        },
+        {
+          "epoch": 50,
+          "loss": 0.7975912988185883,
+          "route_queries": 24,
+          "optimal_routes": 4,
+          "arrived_routes": 24,
+          "optimal_rate": 0.16666666666666666,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 5.708333333333333,
+          "labeled_nodes": 582,
+          "next_hop_hits": 341,
+          "next_hop_accuracy": 0.5859106529209622,
+          "failures": {}
+        },
+        {
+          "epoch": 55,
+          "loss": 0.795879731575648,
+          "route_queries": 24,
+          "optimal_routes": 4,
+          "arrived_routes": 24,
+          "optimal_rate": 0.16666666666666666,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 5.708333333333333,
+          "labeled_nodes": 582,
+          "next_hop_hits": 342,
+          "next_hop_accuracy": 0.5876288659793815,
+          "failures": {}
+        },
+        {
+          "epoch": 60,
+          "loss": 0.7932207882404327,
+          "route_queries": 24,
+          "optimal_routes": 4,
+          "arrived_routes": 24,
+          "optimal_rate": 0.16666666666666666,
+          "arrival_rate": 1.0,
+          "mean_extra_cost_among_arrivals": 5.791666666666667,
+          "labeled_nodes": 582,
+          "next_hop_hits": 339,
+          "next_hop_accuracy": 0.5824742268041238,
+          "failures": {}
+        }
+      ]
+    }
+  ]
+}

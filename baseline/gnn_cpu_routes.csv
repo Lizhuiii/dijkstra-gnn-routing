@@ -1,0 +1,49 @@
+variant,map_id,source,target,optimal_cost,path,status,failure_reason,route_cost,extra_cost
+edge_aware,grid-6-20261818,17,4,12,17 -> 16 -> 10 -> 4,optimal,,12,0
+edge_aware,grid-6-20261818,35,4,23,35 -> 29 -> 23 -> 17 -> 16 -> 10 -> 4,optimal,,23,0
+edge_aware,grid-6-20261818,9,31,17,9 -> 8 -> 7 -> 13 -> 20 -> 26 -> 32 -> 31,optimal,,17,0
+edge_aware,grid-6-20261818,13,31,10,13 -> 20 -> 26 -> 32 -> 31,optimal,,10,0
+edge_aware,grid-6-20261818,27,32,10,27 -> 20 -> 26 -> 32,optimal,,10,0
+edge_aware,grid-6-20261818,35,32,21,35 -> 34 -> 33 -> 32,optimal,,21,0
+edge_aware,grid-7-20261921,34,6,25,34 -> 27 -> 20 -> 19 -> 12 -> 6,suboptimal,,26,1
+edge_aware,grid-7-20261921,38,6,25,38 -> 30 -> 23 -> 16 -> 17 -> 10 -> 11 -> 12 -> 6,optimal,,25,0
+edge_aware,grid-7-20261921,10,13,5,10 -> 11 -> 12 -> 13,optimal,,5,0
+edge_aware,grid-7-20261921,36,13,25,36 -> 29 -> 22 -> 15 -> 16 -> 17 -> 10 -> 11 -> 12 -> 13,optimal,,25,0
+edge_aware,grid-7-20261921,9,31,12,9 -> 16 -> 17 -> 24 -> 31,suboptimal,,14,2
+edge_aware,grid-7-20261921,41,31,14,41 -> 34 -> 33 -> 32 -> 31,optimal,,14,0
+edge_aware,grid-7-20261919,30,18,12,30 -> 23 -> 24 -> 18,optimal,,12,0
+edge_aware,grid-7-20261919,48,18,17,48 -> 47 -> 46 -> 40 -> 33 -> 26 -> 19 -> 18,optimal,,17,0
+edge_aware,grid-7-20261919,12,22,13,12 -> 18 -> 24 -> 23 -> 22,optimal,,13,0
+edge_aware,grid-7-20261919,30,22,7,30 -> 23 -> 22,optimal,,7,0
+edge_aware,grid-7-20261919,22,43,9,22 -> 23 -> 29 -> 35 -> 43,optimal,,9,0
+edge_aware,grid-7-20261919,44,43,3,44 -> 43,optimal,,3,0
+edge_aware,grid-8-20262014,3,11,8,3 -> 11,suboptimal,,9,1
+edge_aware,grid-8-20262014,58,11,22,58 -> 59 -> 50 -> 42 -> 34 -> 26 -> 17 -> 10 -> 11,optimal,,22,0
+edge_aware,grid-8-20262014,24,39,34,24 -> 32 -> 24,not_arrived,cycle,,
+edge_aware,grid-8-20262014,53,39,11,53 -> 54 -> 55 -> 47 -> 39,optimal,,11,0
+edge_aware,grid-8-20262014,41,40,6,41 -> 40,suboptimal,,7,1
+edge_aware,grid-8-20262014,60,40,13,60 -> 59 -> 50 -> 49 -> 48 -> 40,suboptimal,,14,1
+edge_blind,grid-6-20261818,17,4,12,17 -> 11 -> 10 -> 4,suboptimal,,19,7
+edge_blind,grid-6-20261818,35,4,23,35 -> 29 -> 23 -> 17 -> 11 -> 10 -> 4,suboptimal,,30,7
+edge_blind,grid-6-20261818,9,31,17,9 -> 15 -> 21 -> 27 -> 26 -> 32 -> 31,suboptimal,,24,7
+edge_blind,grid-6-20261818,13,31,10,13 -> 19 -> 25 -> 31,suboptimal,,13,3
+edge_blind,grid-6-20261818,27,32,10,27 -> 26 -> 32,suboptimal,,11,1
+edge_blind,grid-6-20261818,35,32,21,35 -> 34 -> 33 -> 32,optimal,,21,0
+edge_blind,grid-7-20261921,34,6,25,34 -> 27 -> 20 -> 13 -> 6,suboptimal,,27,2
+edge_blind,grid-7-20261921,38,6,25,38 -> 31 -> 25 -> 26 -> 20 -> 13 -> 6,suboptimal,,47,22
+edge_blind,grid-7-20261921,10,13,5,10 -> 4 -> 12 -> 13,suboptimal,,9,4
+edge_blind,grid-7-20261921,36,13,25,36 -> 37 -> 30 -> 31 -> 25 -> 26 -> 20 -> 13,suboptimal,,48,23
+edge_blind,grid-7-20261921,9,31,12,9 -> 16 -> 23 -> 30 -> 31,suboptimal,,23,11
+edge_blind,grid-7-20261921,41,31,14,41 -> 40 -> 39 -> 32 -> 31,suboptimal,,15,1
+edge_blind,grid-7-20261919,30,18,12,30 -> 23 -> 24 -> 18,optimal,,12,0
+edge_blind,grid-7-20261919,48,18,17,48 -> 40 -> 33 -> 26 -> 25 -> 18,suboptimal,,26,9
+edge_blind,grid-7-20261919,12,22,13,12 -> 18 -> 24 -> 23 -> 22,optimal,,13,0
+edge_blind,grid-7-20261919,30,22,7,30 -> 23 -> 22,optimal,,7,0
+edge_blind,grid-7-20261919,22,43,9,22 -> 29 -> 36 -> 43,suboptimal,,18,9
+edge_blind,grid-7-20261919,44,43,3,44 -> 43,optimal,,3,0
+edge_blind,grid-8-20262014,3,11,8,3 -> 11,suboptimal,,9,1
+edge_blind,grid-8-20262014,58,11,22,58 -> 50 -> 42 -> 34 -> 26 -> 18 -> 19 -> 11,suboptimal,,35,13
+edge_blind,grid-8-20262014,24,39,34,24 -> 25 -> 26 -> 27 -> 36 -> 45 -> 38 -> 39,suboptimal,,43,9
+edge_blind,grid-8-20262014,53,39,11,53 -> 46 -> 39,suboptimal,,16,5
+edge_blind,grid-8-20262014,41,40,6,41 -> 40,suboptimal,,7,1
+edge_blind,grid-8-20262014,60,40,13,60 -> 59 -> 50 -> 49 -> 41 -> 40,suboptimal,,19,6
