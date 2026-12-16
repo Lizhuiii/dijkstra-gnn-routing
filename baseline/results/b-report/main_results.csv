@@ -1,0 +1,10 @@
+condition,condition_label,method,method_label,queries_per_seed,optimal_rate,optimal_rate_min,optimal_rate_max,arrival_rate,arrival_rate_min,arrival_rate_max,mean_extra_cost,cycles_total
+in_distribution,同分布,dijkstra,Dijkstra,180,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,0.0000,0
+in_distribution,同分布,edge_aware,边权 GNN,180,0.957407,0.955556,0.961111,0.998148,0.994444,1.000000,0.0631,1
+in_distribution,同分布,edge_blind,去边权 GNN,180,0.337037,0.327778,0.355556,1.000000,1.000000,1.000000,4.7056,0
+larger,规模外推,dijkstra,Dijkstra,144,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,0.0000,0
+larger,规模外推,edge_aware,边权 GNN,144,0.761574,0.743056,0.777778,0.803241,0.770833,0.833333,0.0798,85
+larger,规模外推,edge_blind,去边权 GNN,144,0.171296,0.166667,0.180556,0.928241,0.895833,0.958333,7.9176,31
+congestion,拥堵配对,dijkstra,Dijkstra,180,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,0.0000,0
+congestion,拥堵配对,edge_aware,边权 GNN,180,0.925926,0.916667,0.933333,0.988889,0.988889,0.988889,0.0824,6
+congestion,拥堵配对,edge_blind,去边权 GNN,180,0.277778,0.266667,0.288889,1.000000,1.000000,1.000000,8.4241,0
