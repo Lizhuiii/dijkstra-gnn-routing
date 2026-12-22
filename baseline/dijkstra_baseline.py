@@ -75,7 +75,7 @@ def shortest_path(graph, source, target):
 
 def four_intersection_graph(bd_weight):
     graph = {node: {} for node in "ABCD"}
-    roads = (("A", "B", 2), ("A", "C", 3), ("B", "D", bd_weight), ("C", "D", 3))
+    roads = (("A", "B", 1), ("A", "C", 3), ("B", "D", bd_weight), ("C", "D", 2))
     for first, second, weight in roads:
         graph[first][second] = weight
         graph[second][first] = weight
@@ -84,8 +84,8 @@ def four_intersection_graph(bd_weight):
 
 def write_examples(output_dir):
     examples = (
-        ("four_nodes_base", 2, ["A", "B", "D"], 4),
-        ("four_nodes_congestion", 7, ["A", "C", "D"], 6),
+        ("four_nodes_base", 2, ["A", "B", "D"], 3),
+        ("four_nodes_congestion", 10, ["A", "C", "D"], 5),
     )
     rows, traces = [], []
     for map_id, bd_weight, expected_path, expected_cost in examples:
